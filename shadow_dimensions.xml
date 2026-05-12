@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    TG Android Shadow Design Tokens
+    Source: Figma Foundations — Shadow/Elevation
+    https://www.figma.com/design/jg7tG0X7wEkfXPeZYUPsT3/Foundations?node-id=148-1276
+
+    Generated for: TG Android
+    These tokens map to Figma's Effects/Shadow/Drop/* variables.
+
+    Note: Android does not support CSS-style box-shadow spread natively.
+    Use elevation + shadowColor for Material elevation shadows,
+    or render via CardView / custom drawable for precise control.
+-->
+<resources>
+
+    <!-- ═══════════════════════════════════════════
+         ELEVATION — XS
+         Figma: Shadow/Elevation/XS
+         offsetX=0, offsetY=1dp, blur=4dp, spread=0, color=#03032f (alpha 10%)
+         ═══════════════════════════════════════════ -->
+    <dimen name="shadow_elevation_xs_offset_x">0dp</dimen>
+    <dimen name="shadow_elevation_xs_offset_y">1dp</dimen>
+    <dimen name="shadow_elevation_xs_blur">4dp</dimen>
+    <dimen name="shadow_elevation_xs_spread">0dp</dimen>
+    <!-- Material elevation approximation -->
+    <dimen name="shadow_elevation_xs">2dp</dimen>
+
+    <!-- ═══════════════════════════════════════════
+         ELEVATION — S
+         Figma: Shadow/Elevation/S
+         offsetX=0, offsetY=0dp, blur=16dp, spread=0, color=#081a63 (alpha 16%)
+         ═══════════════════════════════════════════ -->
+    <dimen name="shadow_elevation_s_offset_x">0dp</dimen>
+    <dimen name="shadow_elevation_s_offset_y">0dp</dimen>
+    <dimen name="shadow_elevation_s_blur">16dp</dimen>
+    <dimen name="shadow_elevation_s_spread">0dp</dimen>
+    <dimen name="shadow_elevation_s">4dp</dimen>
+
+    <!-- ═══════════════════════════════════════════
+         ELEVATION — M
+         Figma: Shadow/Elevation/M
+         offsetX=0, offsetY=4dp, blur=16dp, spread=0, color=#081a63 (alpha 16%)
+         ═══════════════════════════════════════════ -->
+    <dimen name="shadow_elevation_m_offset_x">0dp</dimen>
+    <dimen name="shadow_elevation_m_offset_y">4dp</dimen>
+    <dimen name="shadow_elevation_m_blur">16dp</dimen>
+    <dimen name="shadow_elevation_m_spread">0dp</dimen>
+    <dimen name="shadow_elevation_m">8dp</dimen>
+
+    <!-- ═══════════════════════════════════════════
+         ELEVATION — L
+         Figma: Shadow/Elevation/L
+         offsetX=0, offsetY=8dp, blur=14dp, spread=-10dp, color=#03032f (alpha 60%)
+         ═══════════════════════════════════════════ -->
+    <dimen name="shadow_elevation_l_offset_x">0dp</dimen>
+    <dimen name="shadow_elevation_l_offset_y">8dp</dimen>
+    <dimen name="shadow_elevation_l_blur">14dp</dimen>
+    <dimen name="shadow_elevation_l_spread">-10dp</dimen>
+    <dimen name="shadow_elevation_l">16dp</dimen>
+
+    <!-- ═══════════════════════════════════════════
+         FUNCTIONAL
+         Figma: Shadow/Functional
+         offsetX=0, offsetY=2dp, blur=20dp, spread=0, color=#111111 (alpha 6%)
+         ═══════════════════════════════════════════ -->
+    <dimen name="shadow_functional_offset_x">0dp</dimen>
+    <dimen name="shadow_functional_offset_y">2dp</dimen>
+    <dimen name="shadow_functional_blur">20dp</dimen>
+    <dimen name="shadow_functional_spread">0dp</dimen>
+    <dimen name="shadow_functional_elevation">4dp</dimen>
+
+</resources>

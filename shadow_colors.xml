@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    TG Android Shadow Color Tokens
+    Source: Figma Foundations — Effects/Shadow/Drop/*/Color
+
+    Color values are extracted directly from Figma variable definitions.
+    Alpha is embedded in the hex (ARGB format for Android).
+
+    Figma hex → Android ARGB conversion:
+      #RRGGBBAA (Figma/CSS) → #AARRGGBB (Android)
+-->
+<resources>
+
+    <!-- Shadow/Elevation/XS — #03032f at 10% opacity
+         Figma: Effects/Shadow/Drop/XS/Elevation/Color = #03032f1a
+         Android ARGB: #1a03032f -->
+    <color name="shadow_elevation_xs_color">#1A03032F</color>
+
+    <!-- Shadow/Elevation/S — #081a63 at 16% opacity
+         Figma: Effects/Shadow/Drop/S/Elevation/Color = #081a6329
+         Android ARGB: #29081a63 -->
+    <color name="shadow_elevation_s_color">#29081A63</color>
+
+    <!-- Shadow/Elevation/M — #081a63 at 16% opacity
+         Figma: Effects/Shadow/Drop/M/Elevation/Color = #081a6329
+         Android ARGB: #29081a63 -->
+    <color name="shadow_elevation_m_color">#29081A63</color>
+
+    <!-- Shadow/Elevation/L — #03032f at 60% opacity
+         Figma: Effects/Shadow/Drop/L/Elevation/Color = #03032f99
+         Android ARGB: #9903032f -->
+    <color name="shadow_elevation_l_color">#9903032F</color>
+
+    <!-- Shadow/Functional — #111111 at 6% opacity
+         Figma: Effects/Shadow/Drop/S/Functional/Color = #1111110f
+         Android ARGB: #0f111111 -->
+    <color name="shadow_functional_color">#0F111111</color>
+
+</resources>
