@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+      <!-- Shadow/Elevation/XS: #03032F at 10% -->
+      <color name="shadow_elevation_xs_color">#1A03032F</color>
+      <!-- Shadow/Elevation/S: #081A63 at 16% -->
+      <color name="shadow_elevation_s_color">#29081A63</color>
+      <!-- Shadow/Elevation/M: #081A63 at 16% -->
+      <color name="shadow_elevation_m_color">#29081A63</color>
+      <!-- Shadow/Elevation/L: #03032F at 60% -->
+      <color name="shadow_elevation_l_color">#9903032F</color>
+      <!-- Shadow/Functional: #111111 at 6% -->
+      <color name="shadow_functional_color">#0F111111</color>
+</resources>
